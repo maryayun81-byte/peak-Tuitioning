@@ -5,11 +5,11 @@ import Image from 'next/image'
 import { useCallback, useEffect, useRef, useState } from 'react'
 
 const RESULTS = [
-  { src: '/kjsea-2026-01.svg', alt: 'Anonymised 2026 KJSEA candidate result sheet, showing subject performance and pathway scores' },
-  { src: '/kjsea-2026-02.svg', alt: 'Anonymised 2026 KJSEA candidate result sheet, showing subject performance and pathway scores' },
-  { src: '/kjsea-2026-03.svg', alt: 'Anonymised 2026 KJSEA candidate result sheet, showing subject performance and pathway scores' },
-  { src: '/kjsea-2026-04.svg', alt: 'Anonymised 2026 KJSEA candidate result sheet, showing subject performance and pathway scores' },
-  { src: '/kjsea-2026-05.svg', alt: 'Anonymised 2026 KJSEA candidate result sheet, showing subject performance and pathway scores' },
+  { src: '/images/kjsea-2026/WhatsApp Image 2026-12-14 at 9.30.29 PM.jpeg', alt: '2026 KJSEA learner result sheet, showing subject performance and pathway scores' },
+  { src: '/images/kjsea-2026/WhatsApp Image 2026-12-14 at 9.31.43 PM.jpeg', alt: '2026 KJSEA learner result sheet, showing subject performance and pathway scores' },
+  { src: '/images/kjsea-2026/WhatsApp Image 2026-12-14 at 9.35.07 PM.jpeg', alt: '2026 KJSEA learner result sheet, showing subject performance and pathway scores' },
+  { src: '/images/kjsea-2026/WhatsApp Image 2026-12-14 at 9.35.37 PM.jpeg', alt: '2026 KJSEA learner result sheet, showing subject performance and pathway scores' },
+  { src: '/images/kjsea-2026/WhatsApp Image 2026-12-14 at 9.36.31 PM.jpeg', alt: '2026 KJSEA learner result sheet, showing subject performance and pathway scores' },
 ]
 
 export function KJSEAResultsCarousel() {
@@ -120,7 +120,7 @@ export function KJSEAResultsCarousel() {
             </div>
             <h3 className="text-2xl font-bold leading-tight tracking-tight text-slate-900 sm:text-3xl">Every subject tells part of the story.</h3>
             <p className="mt-4 text-sm leading-7 text-slate-600">
-              These anonymised result records offer a glimpse of performance across English,
+              These original result records offer a glimpse of performance across English,
               Kiswahili, Mathematics, Integrated Science and the wider learning areas.
             </p>
             <div className="mt-7 border-t border-slate-200 pt-5">
