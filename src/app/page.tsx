@@ -7,6 +7,7 @@ import { OrdinaryVsPeak } from '../components/homepage/OrdinaryVsPeak'
 import { ProgrammeDiscovery } from '../components/homepage/ProgrammeDiscovery'
 import { ProgrammesAndFees } from '../components/homepage/ProgrammesAndFees'
 import { EvidenceWall } from '../components/homepage/EvidenceWall'
+import { KJSEAResultsCarousel } from '../components/homepage/KJSEAResultsCarousel'
 import { TestimonialSystem } from '../components/homepage/TestimonialSystem'
 import { TeachersCarousel } from '../components/homepage/TeachersCarousel'
 import { CampusSection } from '../components/homepage/CampusSection'
@@ -61,6 +62,7 @@ export default function HomePage() {
       <ProgrammeDiscovery />
       <ProgrammesAndFees />
       <EvidenceWall />
+      <KJSEAResultsCarousel />
       <TestimonialSystem />
       <TeachersCarousel />
       <GalleryCarousel />
