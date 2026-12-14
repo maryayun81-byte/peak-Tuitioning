@@ -5,11 +5,11 @@ import Image from 'next/image'
 import { useCallback, useEffect, useRef, useState } from 'react'
 
 const RESULTS = [
-  { src: '/images/kjsea-2026/WhatsApp Image 2026-12-14 at 9.30.29 PM.jpeg', alt: '2026 KJSEA learner result sheet, showing subject performance and pathway scores' },
-  { src: '/images/kjsea-2026/WhatsApp Image 2026-12-14 at 9.31.43 PM.jpeg', alt: '2026 KJSEA learner result sheet, showing subject performance and pathway scores' },
-  { src: '/images/kjsea-2026/WhatsApp Image 2026-12-14 at 9.35.07 PM.jpeg', alt: '2026 KJSEA learner result sheet, showing subject performance and pathway scores' },
-  { src: '/images/kjsea-2026/WhatsApp Image 2026-12-14 at 9.35.37 PM.jpeg', alt: '2026 KJSEA learner result sheet, showing subject performance and pathway scores' },
-  { src: '/images/kjsea-2026/WhatsApp Image 2026-12-14 at 9.36.31 PM.jpeg', alt: '2026 KJSEA learner result sheet, showing subject performance and pathway scores' },
+  { src: '/images/kjsea-2026/WhatsApp%20Image%202026-12-14%20at%209.30.29%20PM.jpeg', alt: '2026 KJSEA learner result sheet, showing subject performance and pathway scores' },
+  { src: '/images/kjsea-2026/WhatsApp%20Image%202026-12-14%20at%209.31.43%20PM.jpeg', alt: '2026 KJSEA learner result sheet, showing subject performance and pathway scores' },
+  { src: '/images/kjsea-2026/WhatsApp%20Image%202026-12-14%20at%209.35.07%20PM.jpeg', alt: '2026 KJSEA learner result sheet, showing subject performance and pathway scores' },
+  { src: '/images/kjsea-2026/WhatsApp%20Image%202026-12-14%20at%209.35.37%20PM.jpeg', alt: '2026 KJSEA learner result sheet, showing subject performance and pathway scores' },
+  { src: '/images/kjsea-2026/WhatsApp%20Image%202026-12-14%20at%209.36.31%20PM.jpeg', alt: '2026 KJSEA learner result sheet, showing subject performance and pathway scores' },
 ]
 
 export function KJSEAResultsCarousel() {
@@ -26,7 +26,7 @@ export function KJSEAResultsCarousel() {
   }, [active])
 
   useEffect(() => {
-    if (paused || !isInView || reduceMotion) return
+    if (paused || !isInView) return
     const timer = window.setTimeout(() => {
       const candidate = active + direction
       if (candidate >= RESULTS.length || candidate < 0) {
@@ -48,12 +48,6 @@ export function KJSEAResultsCarousel() {
       id="kjsea-results"
       ref={sectionRef}
       className="relative overflow-hidden bg-[#F8FAFC] py-16 md:py-24"
-      onMouseEnter={() => setPaused(true)}
-      onMouseLeave={() => setPaused(false)}
-      onFocusCapture={() => setPaused(true)}
-      onBlurCapture={(event) => {
-        if (!event.currentTarget.contains(event.relatedTarget as Node | null)) setPaused(false)
-      }}
     >
       <div className="pointer-events-none absolute -right-40 top-10 h-96 w-96 rounded-full bg-peak-green/[0.045] blur-3xl" />
       <div className="pointer-events-none absolute -left-40 bottom-0 h-80 w-80 rounded-full bg-peak-blue/[0.04] blur-3xl" />
@@ -112,7 +106,12 @@ export function KJSEAResultsCarousel() {
                 <svg viewBox="0 0 24 24" className="h-4 w-4" fill="none" stroke="currentColor" strokeWidth="2"><path d="m9 18 6-6-6-6" strokeLinecap="round" strokeLinejoin="round" /></svg>
               </button>
             </div>
-            <p className="mt-3 text-center text-[11px] text-slate-400">Auto-advances · pauses when you interact</p>
+            <div className="mt-3 flex items-center justify-center gap-3">
+              <p className="text-[11px] text-slate-400">Auto-advances every 5 seconds</p>
+              <button type="button" onClick={() => setPaused((value) => !value)} aria-pressed={paused} className="rounded-full border border-slate-200 bg-white px-3 py-1.5 text-[11px] font-semibold text-slate-600 transition hover:border-peak-green hover:text-peak-green focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-peak-green">
+                {paused ? 'Resume' : 'Pause'}
+              </button>
+            </div>
           </div>
           <div className="mx-auto max-w-sm text-center lg:text-left">
             <div className="mb-5 inline-flex items-center gap-2 rounded-full border border-peak-green/15 bg-white px-3 py-1.5 text-[10px] font-bold uppercase tracking-[0.16em] text-peak-green shadow-sm">
