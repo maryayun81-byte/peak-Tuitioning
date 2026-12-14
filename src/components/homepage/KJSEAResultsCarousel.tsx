@@ -5,11 +5,11 @@ import Image from 'next/image'
 import { useCallback, useEffect, useRef, useState } from 'react'
 
 const RESULTS = [
-  { src: '/kjsea-2026-01.webp', alt: 'Anonymised 2026 KJSEA candidate result sheet, showing subject performance and pathway scores' },
-  { src: '/kjsea-2026-02.webp', alt: 'Anonymised 2026 KJSEA candidate result sheet, showing subject performance and pathway scores' },
-  { src: '/kjsea-2026-03.webp', alt: 'Anonymised 2026 KJSEA candidate result sheet, showing subject performance and pathway scores' },
-  { src: '/kjsea-2026-04.webp', alt: 'Anonymised 2026 KJSEA candidate result sheet, showing subject performance and pathway scores' },
-  { src: '/kjsea-2026-05.webp', alt: 'Anonymised 2026 KJSEA candidate result sheet, showing subject performance and pathway scores' },
+  { src: '/kjsea-2026-01.svg', alt: 'Anonymised 2026 KJSEA candidate result sheet, showing subject performance and pathway scores' },
+  { src: '/kjsea-2026-02.svg', alt: 'Anonymised 2026 KJSEA candidate result sheet, showing subject performance and pathway scores' },
+  { src: '/kjsea-2026-03.svg', alt: 'Anonymised 2026 KJSEA candidate result sheet, showing subject performance and pathway scores' },
+  { src: '/kjsea-2026-04.svg', alt: 'Anonymised 2026 KJSEA candidate result sheet, showing subject performance and pathway scores' },
+  { src: '/kjsea-2026-05.svg', alt: 'Anonymised 2026 KJSEA candidate result sheet, showing subject performance and pathway scores' },
 ]
 
 export function KJSEAResultsCarousel() {
